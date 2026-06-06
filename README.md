@@ -1,28 +1,27 @@
 <div align="left">
+⌁ Mayala Jesus
+Data Engineer, Full Stack Developer & Product Builder
 
-# ⌁ Mayala Jesus
+Building data systems, developer tools and digital products.
 
-Data Engineer & Freelance Developer
+⌁ About
 
-<sub>Building data systems, tracking and infrastructure for digital products</sub>
+I build software, data infrastructure and automation systems that simplify complex workflows.
 
-</div>
+My background combines data engineering, analytics and full stack development, allowing me to work across the entire product lifecycle — from data collection and processing to application development and deployment.
 
-## ⌁ About
+I'm particularly interested in developer tools, automation platforms and data-driven products. Currently building projects such as Dotset, a platform that helps users install and configure software faster through curated setup collections.
 
-I build pipelines, integrations and tracking systems with GTM.
+⌁ Work
 
-Focused on marketing analytics, data infrastructure and scalable workflows.
-
-
-## ⌁ Work
-
-• Data Engineering & ETL  
-• Web Tracking & Analytics  
-• API Integrations  
-• Dashboards & BI  
-• Automation via code  
-
+• Full Stack Development
+• Data Engineering & ETL
+• Developer Tools
+• SaaS Products
+• Web Tracking & Analytics
+• API Integrations
+• Dashboards & BI
+• Process Automation
 
 ## ⌁ Stack
 
